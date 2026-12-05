@@ -1,5 +1,6 @@
 // Lab 7: Campus Cafe page (index.html). Test after each step.
 // If you use an AI tool, describe how you used it in a comment here.
+// My work is based on the Week 10 and Week 11 course materials, and I used chatgpt to doublecheck if there was any errors.
 
 // PART B: CHANGE THE PAGE
 // - Set the h1 (#pageTitle) text to a title of your choice.
